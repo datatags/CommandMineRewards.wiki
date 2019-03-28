@@ -1,5 +1,7 @@
 In my opinion, the command list and information looks much nicer in-game, but it is also slightly less detailed in-game.
 
+TODO: make it look not ugly
+
 /cmr: Gives plugin information.
 /cmr help: Gives a list of sub-commands for the command /cmr.
 /cmr reload: Reloads the multiplier, the list of blocks that trigger the rewards, and the rewards themselves and their properties (the chance of getting the reward and the commands to run upon triggering).
